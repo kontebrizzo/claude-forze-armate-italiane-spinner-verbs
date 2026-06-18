@@ -1,4 +1,4 @@
-# 🪖 Claude Code Spinner Verbs — Forze Armate Italiane Edition
+# 🪖 Claude Spinner Verbs — Forze Armate Italiane Edition
 
 Ogni progetto è una guerra. Ogni ticket è una battaglia. Ogni bug è il nemico che si annida nelle trincee del codice legacy, e tu — sviluppatore — sei l'unico che può stanarlo.
 
