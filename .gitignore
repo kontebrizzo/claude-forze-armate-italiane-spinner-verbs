@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code — config locale di progetto (non commitmare mai)
+.claude/settings.local.json
+.claude/settings.json
+
+# Node (nel caso qualcuno aggiunga tooling o script di validazione)
+node_modules/
+package-lock.json
+yarn.lock
+*.log
+
+# Python (chi volesse scrivere script di generazione/validazione)
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Preset personali dei fork — convenzione: *-personal.json, *-local.json, *-private.json
+*-personal.json
+*-local.json
+*-private.json
+
+# Bozze e draft
+draft/
+wip/
+*.draft.json
+*.wip.json
